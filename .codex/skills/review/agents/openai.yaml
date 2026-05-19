@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review"
+  short_description: "Review changes against Harness guardrails"
+  default_prompt: "Use $harness-review to review the current project changes against Harness guardrails."

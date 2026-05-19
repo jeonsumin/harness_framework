@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness"
+  short_description: "Plan and execute Harness phase workflows"
+  default_prompt: "Use $harness to plan or run a Harness phase workflow for this project."
